@@ -191,3 +191,7 @@ Stop and report rather than guessing when:
 - work deletes legacy cloud resources without an explicit cleanup scope, drifts into DNS cutover, recreates the heavy engine inside the web runtime, or treats a hosting shell as a substitute for the assigned product issue.
 
 Partial, well-documented working implementation is preferable to more speculative planning.
+
+## Shared engineering workflow
+
+Read [docs/engineering-workflow.md](docs/engineering-workflow.md) for bounded implementation, risk-scaled verification, branch coordination and release evidence. Existing project-specific requirements and release gates above remain controlling. Do not treat this workflow as authorization to build or deploy outside the current issue.
